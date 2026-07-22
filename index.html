@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Location Vehicule</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <h2 class="logo">
+          KEMBA
+          <span>BUSINESS COMPANY</span>
+        </h2>
+        <div class="nav-link">
+          <a href="">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>ACCUEIL</span>
+          </a>
+
+          <a href="">
+            <i class="fa-solid fa-car-side"></i>
+            <span>VEHICULE</span>
+          </a>
+          <a href="#"
+            ><i class="fa-solid fa-key"></i>
+            <span>LOCATION</span>
+          </a>
+
+          <a href="#"
+            ><i class="fa-solid fa-tags"></i>
+            <span>VENTE</span>
+          </a>
+
+          <a href="">
+            <i class="fa-solid fa-envelope"></i>
+            <span>CONTACT</span>
+          </a>
+        </div>
+        <div class="menu-burger">
+          <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+      </nav>
+      <!-- SIDEBAR -->
+      <div class="sidebar" id="sidebar">
+        <div class="close-btn" id="close-btn">&times;</div>
+        <ul>
+          <li>
+            <a href="#">
+              VEHICULE
+              <i class="fa-solid fa-car-side"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span>LOCATION</span>
+              <i class="fa-solid fa-key"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span>VENTE</span>
+              <i class="fa-solid fa-tags"></i>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              CONTACT
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </li>
+        </ul>
+        <div class="bottom">
+          <a href="">
+            <span>Service client</span>
+            <i class="fas fa-info-circle"></i>
+          </a>
+          <div id="google-translate-element">
+            <div class="langue">
+              <p onclick="toggleMenu()">
+                <span id="current-langue">Français</span>
+                <i class="fas fa-chevron-down"></i>
+              </p>
+
+              <ul id="lang-menu" class="hidden">
+                <li onclick="changelangue('fr')">Français</li>
+                <li onclick="changelangue('en')">English</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="about">
+      <div class="about-title reveal">
+        <h2>QUI SOMME NOUS ?</h2>
+        <p>
+          Votre partenaire de confiance pour la location et la vente de
+          véhicules.
+        </p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-card reveal">
+          <i class="fa-solid fa-car-side"></i>
+          <h3>Location</h3>
+          <p>
+            Nous proposons des véhicules fiables et comfortables pour vos
+            déplacements profesionnels, touristiques ou personnels.
+          </p>
+        </div>
+
+        <div class="about-card reveal">
+          <i class="fa-solid fa-tags"></i>
+          <h3>Vente</h3>
+          <p>
+            Découvrez une sélection de véhicules neufs et d'occasion,
+            soigneusement controlés et proposés à des prix compétitifs
+          </p>
+        </div>
+
+        <div class="about-card reveal">
+          <i class="fa-solid fa-handshake"></i>
+          <h3>Notre engagement</h3>
+          <p>
+            Offrir un service rapide, transparent et de qualité afin de
+            satisfaire chacun de nos clients
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="script.js"></script>
+</html>
