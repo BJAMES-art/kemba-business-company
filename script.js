@@ -115,20 +115,22 @@ if (sidebar) {
   });
 }
 
-const reveals = document.querySelectorAll(".reveal");
-function revealElements() {
-  reveals.forEach((Element, index) => {
-    const top = Element.getBoundingClientRect().top;
+// ANIMATION SITE MODERNE
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      } else {
+        entry.target.classList.remove("active");
+      }
+    });
+  },
+  {
+    threshold: 0.2,
+  },
+);
 
-    const visible = window.innerHeight - 100;
-
-    if (top < visible) {
-      setTimeout(() => {
-        Element.classList.add("active");
-      }, index * 250);
-    }
-  });
-}
-
-window.addEventListener("scroll", revealElements);
-revealElements();
+document.querySelectorAll(".reveal").forEach((el) => {
+  observer.observe(el);
+});
