@@ -134,3 +134,33 @@ const observer = new IntersectionObserver(
 document.querySelectorAll(".reveal").forEach((el) => {
   observer.observe(el);
 });
+
+// FAQ TOGGLE
+const questions = document.querySelectorAll(".faq-question");
+
+questions.forEach((q) => {
+  q.onclick = () => {
+    const answer = q.nextElementSibling;
+    answer.classList.toggle("show");
+  };
+});
+
+// ==============================
+// FORMULAIRE DE CONTACT
+// ==============================
+
+const contactForm = document.getElementById("contact-form");
+const formMessage = document.getElementById("form-message");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    formMessage.textContent =
+      "Merci ! Votre message a bien été préparé. Notre équipe vous contactera prochainement.";
+
+    formMessage.style.color = "#198754";
+
+    contactForm.reset();
+  });
+}

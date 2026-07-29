@@ -205,100 +205,69 @@ header {
 /* HERO */
 .hero {
   position: relative;
-
   width: 100%;
-
   height: 100vh;
-
   background: url("Images/heropic.jpeg") center center/cover no-repeat;
-
   display: flex;
-
   justify-content: center;
-
   align-items: center;
-
   overflow: hidden;
 }
 
 .hero-overlay {
   position: absolute;
-
   inset: 0;
-
   background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.55));
 }
 
 .hero-content {
   position: relative;
-
   z-index: 2;
-
   color: white;
-
   text-align: center;
-
   max-width: 900px;
-
   padding: 20px;
-
   animation: heroContent 1.2s ease;
 }
 
 .hero-subtitle {
   display: inline-block;
-
   color: #f4c430;
-
   font-size: 18px;
-
   letter-spacing: 2px;
-
   margin-bottom: 20px;
 }
 
 .hero h1 {
   font-size: 60px;
-
   line-height: 1.2;
-
   margin-bottom: 25px;
 }
 
 .hero p {
   color: #ddd;
-
   font-size: 20px;
-
   line-height: 1.8;
-
   margin-bottom: 40px;
 }
 
 .hero-buttons {
   display: flex;
-
   justify-content: center;
-
   gap: 20px;
-
   flex-wrap: wrap;
 }
 
 .btn-primary,
 .btn-secondary {
   padding: 16px 35px;
-
   border-radius: 50px;
-
   font-weight: bold;
-
   transition: 0.4s;
 }
 
 .btn-primary {
   border: 2px solid #fff;
-
   color: white;
 }
 
@@ -310,15 +279,12 @@ header {
 
 .btn-secondary {
   border: 2px solid #fff;
-
   color: white;
 }
 
 .btn-secondary:hover {
   background: white;
-
   color: black;
-
   transform: translateY(-5px);
 }
 
@@ -448,23 +414,96 @@ header {
 }
 
 .delay-1 {
-  transition-delay: 0.3s;
+  transition-delay: 0.2s;
 }
 
 .delay-2 {
-  transition-delay: 0.6s;
+  transition-delay: 0.4s;
 }
 
 .delay-3 {
-  transition-delay: 0.9s;
+  transition-delay: 0.6s;
 }
 
 .delay-4 {
-  transition-delay: 1.2s;
+  transition-delay: 0.8s;
 }
 
 .delay-5 {
-  transition-delay: 1.5s;
+  transition-delay: 1s;
+}
+
+/* POURQUOI NOUS ?  */
+.advantages {
+  padding: 100px 80px;
+
+  background: white;
+}
+
+.advantages-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+
+  margin-top: 60px;
+}
+
+.adv-card {
+  background: #fff;
+
+  padding: 35px;
+
+  border-radius: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+
+  border: 2px solid transparent;
+}
+
+.adv-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #f4c430;
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+.adv-card i {
+  width: 80px;
+
+  height: 80px;
+
+  line-height: 80px;
+
+  font-size: 34px;
+
+  background: #111;
+
+  color: #f4c430;
+
+  border-radius: 50%;
+
+  margin-bottom: 25px;
+}
+
+.adv-card h3 {
+  margin-bottom: 15px;
+
+  font-size: 22px;
+
+  color: #111;
+}
+
+.adv-card p {
+  color: #666;
+
+  line-height: 1.8;
 }
 
 /* LOCATION  */
@@ -580,6 +619,591 @@ header {
   color: black;
 }
 
+/*==========================
+        VENTE
+===========================*/
+
+.sale-cars {
+  padding: 100px 80px;
+
+  background: #ffffff;
+}
+
+.sale-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 35px;
+}
+
+.sale-card {
+  background: white;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+
+  position: relative;
+}
+
+.sale-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+.sale-card img {
+  width: 100%;
+
+  height: 230px;
+
+  object-fit: cover;
+}
+
+.sale-badge {
+  position: absolute;
+
+  top: 15px;
+
+  right: 15px;
+
+  background: #f4c430;
+
+  color: #111;
+
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+
+  font-weight: bold;
+}
+
+.sale-info {
+  padding: 25px;
+}
+
+.sale-info h3 {
+  margin-bottom: 20px;
+}
+
+.sale-details {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  color: #666;
+}
+
+.sale-price {
+  margin: 25px 0;
+
+  color: #f4c430;
+
+  font-size: 32px;
+
+  font-weight: bold;
+}
+
+.btn-sale {
+  display: inline-block;
+
+  padding: 12px 25px;
+
+  background: #111;
+
+  color: white;
+
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+
+.btn-sale:hover {
+  background: #f4c430;
+
+  color: black;
+}
+
+/*=================================
+      COMMENT ÇA MARCHE
+==================================*/
+
+.process {
+  padding: 100px 80px;
+
+  background: #f8f8f8;
+}
+
+.process-container {
+  margin-top: 70px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+
+  position: relative;
+}
+
+.process-container::before {
+  content: "";
+
+  position: absolute;
+
+  top: 40px;
+
+  left: 12%;
+
+  width: 76%;
+
+  height: 4px;
+
+  background: #f4c430;
+
+  z-index: 0;
+}
+
+.process-step {
+  position: relative;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 35px 25px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+
+  z-index: 1;
+}
+
+.process-step:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+.step-number {
+  width: 50px;
+
+  height: 50px;
+
+  background: #111;
+
+  color: #f4c430;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  margin: 0 auto 20px;
+
+  border: 4px solid #f4c430;
+}
+
+.process-step i {
+  font-size: 42px;
+
+  color: #f4c430;
+
+  margin-bottom: 20px;
+}
+
+.process-step h3 {
+  margin-bottom: 15px;
+
+  color: #111;
+}
+
+.process-step p {
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/*==========================
+            FAQ
+===========================*/
+
+.faq {
+  padding: 100px 80px;
+  background: #fff;
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: 60px auto 0;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.faq-item:hover {
+  border-color: #f4c430;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 22px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+}
+
+.faq-question i {
+  transition: 0.3s;
+}
+
+.faq-question.active i {
+  transform: rotate(45deg);
+  color: #f4c430;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.faq-answer p {
+  padding: 0 25px 25px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.faq-answer.show {
+  max-height: 250px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 100px 80px;
+  background: #f7f7f7;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  font-size: 22px;
+  color: white;
+
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  transform: translateY(-6px) scale(1.1);
+}
+
+/* Couleurs réseaux */
+.social-links a {
+  background: #25d366;
+}
+
+.social-links a:nth-child(2) {
+  background: #ddd;
+}
+
+.social-links i {
+  color: white;
+  font-size: 30px;
+}
+
+.localisation i {
+  cursor: pointer;
+  font-size: 50px;
+  color: #f4b430;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-description {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+/*=================================
+            CONTACT
+==================================*/
+
+.contact {
+  padding: 100px 80px;
+  background: #f7f7f7;
+}
+
+/* CONTENEUR */
+
+.contact-container {
+  max-width: 1200px;
+  margin: 60px auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 50px;
+  align-items: stretch;
+}
+
+/* ================================
+        INFORMATIONS
+================================ */
+
+.contact-info {
+  background: #111;
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.contact-info h3 {
+  font-size: 28px;
+  color: #f4c430;
+  margin-bottom: 15px;
+}
+
+.contact-description {
+  color: #ccc;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* ELEMENT */
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.contact-icon {
+  min-width: 50px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4c430;
+  border-radius: 50%;
+}
+
+.contact-icon i {
+  color: #111;
+  font-size: 20px;
+}
+
+.contact-item h4 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.contact-item a {
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.contact-item a:hover {
+  color: #f4c430;
+}
+
+.contact-item p {
+  color: #ccc;
+}
+
+/* HORAIRES */
+
+.contact-hours {
+  display: flex;
+  gap: 18px;
+  padding-top: 25px;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.contact-hours > i {
+  font-size: 22px;
+  color: #f4c430;
+  margin-top: 3px;
+}
+
+.contact-hours h4 {
+  margin-bottom: 8px;
+}
+
+.contact-hours p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* ================================
+            FORMULAIRE
+================================ */
+
+.contact-form {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #111;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #fafafa;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.form-group textarea {
+  resize: vertical;
+
+  min-height: 140px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #f4c430;
+
+  background: white;
+
+  box-shadow: 0 0 0 3px rgba(244, 196, 48, 0.12);
+}
+
+/* BOUTON */
+
+.contact-btn {
+  width: 100%;
+
+  border: none;
+
+  padding: 15px 25px;
+
+  border-radius: 10px;
+
+  background: #111;
+
+  color: white;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.contact-btn i {
+  color: #f4c430;
+
+  margin-right: 8px;
+}
+
+.contact-btn:hover {
+  background: #f4c430;
+
+  color: #111;
+
+  transform: translateY(-3px);
+}
+
+.contact-btn:hover i {
+  color: #111;
+}
+
+/* MESSAGE */
+
+.form-message {
+  text-align: center;
+
+  margin-top: 15px;
+
+  font-size: 14px;
+}
+
 /* ==========================
       1024px
 ========================== */
@@ -634,6 +1258,34 @@ header {
 
   .car-card img {
     height: 200px;
+  }
+
+  .process-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-container::before {
+    display: none;
+  }
+
+  .contact {
+    padding: 90px 35px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+
+    gap: 30px;
+  }
+
+  .contact {
+    padding: 90px 35px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+
+    gap: 30px;
   }
 }
 
@@ -701,6 +1353,7 @@ header {
   .hero {
     padding: 0 20px;
   }
+
   .about,
   .cars {
     padding: 80px 20px;
@@ -715,9 +1368,40 @@ header {
   .cars-grid {
     grid-template-columns: 1fr;
   }
+  .advantages {
+    padding: 80px 20px;
+  }
 
   .car-card img {
     height: 230px;
+  }
+
+  .sale-cars {
+    padding: 80px 20px;
+  }
+
+  .process {
+    padding: 80px 20px;
+  }
+
+  .faq {
+    padding: 80px 20px;
+  }
+
+  .contact {
+    padding: 80px 20px;
+  }
+
+  .contact-container {
+    margin-top: 45px;
+  }
+
+  .contact {
+    padding: 80px 20px;
+  }
+
+  .contact-container {
+    margin-top: 45px;
   }
 }
 
@@ -781,6 +1465,17 @@ header {
     font-size: 38px;
   }
 
+  .adv-card {
+    padding: 25px;
+  }
+
+  .adv-card i {
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    font-size: 28px;
+  }
+
   .car-info {
     padding: 20px;
   }
@@ -789,17 +1484,105 @@ header {
     font-size: 20px;
   }
 
-  .price {
-    font-size: 25px;
-  }
-
   .btn-book {
     width: 100%;
     text-align: center;
   }
 
+  .sale-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sale-card img {
+    height: 210px;
+  }
+
+  .sale-price {
+    font-size: 28px;
+  }
+
+  .process-container {
+    grid-template-columns: 1fr;
+  }
+
+  .process-step {
+    padding: 30px 20px;
+  }
+
+  .faq-question {
+    font-size: 15px;
+
+    padding: 18px;
+  }
+
+  .faq-answer p {
+    padding: 0 18px 20px;
+  }
+
+  .contact {
+    padding: 70px 15px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 25px 20px;
+  }
+
+  .contact-info h3 {
+    font-size: 23px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .contact-item {
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    min-width: 45px;
+
+    width: 45px;
+
+    height: 45px;
+  }
+
   .sidebar {
     width: 100%;
+  }
+
+  .contact {
+    padding: 70px 15px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 25px 20px;
+  }
+
+  .contact-info h3 {
+    font-size: 23px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .contact-item {
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    min-width: 45px;
+
+    width: 45px;
+
+    height: 45px;
   }
 }
 
@@ -872,5 +1655,43 @@ header {
   .btn-book {
     padding: 10px;
     font-size: 14px;
+  }
+
+  .contact {
+    padding: 60px 10px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 22px 15px;
+  }
+
+  .contact-info h3 {
+    font-size: 21px;
+  }
+
+  .contact-description,
+  .contact-item a,
+  .contact-item p {
+    font-size: 13px;
+  }
+
+  .contact {
+    padding: 60px 10px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 22px 15px;
+  }
+
+  .contact-info h3 {
+    font-size: 21px;
+  }
+
+  .contact-description,
+  .contact-item a,
+  .contact-item p {
+    font-size: 13px;
   }
 }
